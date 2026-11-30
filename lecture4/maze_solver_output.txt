@@ -1,0 +1,14 @@
+=== BFS ===
+Moves: 5
+Cells explored: 8
+S**#
+##*.
+..*E
+
+=== DFS ===
+Moves: 5
+Cells explored: 6
+S**#
+##**
+...E
+
