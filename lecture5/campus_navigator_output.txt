@@ -1,0 +1,3 @@
+=== Campus Navigator (Dijkstra) ===
+Start building: Target building:   Shortest path: A -> C -> D -> F
+  Distance: 11
