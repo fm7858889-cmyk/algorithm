@@ -1,0 +1,78 @@
+   sorted n=  1000  insertion: 0.000049 s
+   sorted n=  1000      merge: 0.000608 s
+   sorted n=  1000      quick: 0.000747 s
+   sorted n=  1000    builtin: 0.000003 s
+   sorted n=  2000  insertion: 0.000098 s
+   sorted n=  2000      merge: 0.001287 s
+   sorted n=  2000      quick: 0.001543 s
+   sorted n=  2000    builtin: 0.000006 s
+   sorted n=  5000  insertion: 0.000253 s
+   sorted n=  5000      merge: 0.003468 s
+   sorted n=  5000      quick: 0.004153 s
+   sorted n=  5000    builtin: 0.000016 s
+   sorted n= 10000      merge: 0.007368 s
+   sorted n= 10000      quick: 0.008380 s
+   sorted n= 10000    builtin: 0.000057 s
+   sorted n= 20000      merge: 0.015517 s
+   sorted n= 20000      quick: 0.018496 s
+   sorted n= 20000    builtin: 0.000110 s
+ reversed n=  1000  insertion: 0.017556 s
+ reversed n=  1000      merge: 0.000600 s
+ reversed n=  1000      quick: 0.000731 s
+ reversed n=  1000    builtin: 0.000005 s
+ reversed n=  2000  insertion: 0.076572 s
+ reversed n=  2000      merge: 0.001285 s
+ reversed n=  2000      quick: 0.001593 s
+ reversed n=  2000    builtin: 0.000010 s
+ reversed n=  5000  insertion: 0.493634 s
+ reversed n=  5000      merge: 0.003564 s
+ reversed n=  5000      quick: 0.004373 s
+ reversed n=  5000    builtin: 0.000029 s
+ reversed n= 10000      merge: 0.007528 s
+ reversed n= 10000      quick: 0.008639 s
+ reversed n= 10000    builtin: 0.000093 s
+ reversed n= 20000      merge: 0.015983 s
+ reversed n= 20000      quick: 0.018984 s
+ reversed n= 20000    builtin: 0.000114 s
+   random n=  1000  insertion: 0.009493 s
+   random n=  1000      merge: 0.000898 s
+   random n=  1000      quick: 0.000925 s
+   random n=  1000    builtin: 0.000095 s
+   random n=  2000  insertion: 0.039253 s
+   random n=  2000      merge: 0.001970 s
+   random n=  2000      quick: 0.001912 s
+   random n=  2000    builtin: 0.000181 s
+   random n=  5000  insertion: 0.266556 s
+   random n=  5000      merge: 0.005485 s
+   random n=  5000      quick: 0.004981 s
+   random n=  5000    builtin: 0.000451 s
+   random n= 10000      merge: 0.011646 s
+   random n= 10000      quick: 0.010226 s
+   random n= 10000    builtin: 0.001002 s
+   random n= 20000      merge: 0.025067 s
+   random n= 20000      quick: 0.022365 s
+   random n= 20000    builtin: 0.002239 s
+
+===== Input: sorted =====
+       n    insertion        merge        quick      builtin
+    1000     0.000049     0.000608     0.000747     0.000003
+    2000     0.000098     0.001287     0.001543     0.000006
+    5000     0.000253     0.003468     0.004153     0.000016
+   10000      skipped     0.007368     0.008380     0.000057
+   20000      skipped     0.015517     0.018496     0.000110
+
+===== Input: reversed =====
+       n    insertion        merge        quick      builtin
+    1000     0.017556     0.000600     0.000731     0.000005
+    2000     0.076572     0.001285     0.001593     0.000010
+    5000     0.493634     0.003564     0.004373     0.000029
+   10000      skipped     0.007528     0.008639     0.000093
+   20000      skipped     0.015983     0.018984     0.000114
+
+===== Input: random =====
+       n    insertion        merge        quick      builtin
+    1000     0.009493     0.000898     0.000925     0.000095
+    2000     0.039253     0.001970     0.001912     0.000181
+    5000     0.266556     0.005485     0.004981     0.000451
+   10000      skipped     0.011646     0.010226     0.001002
+   20000      skipped     0.025067     0.022365     0.002239
